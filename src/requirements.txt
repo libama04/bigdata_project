@@ -1,4 +1,4 @@
-pyspark>=3.5
+# pyspark is provided by the Onyxia service (/opt/spark): do not install it
 duckdb>=1.0
 pandas>=2.0
 pyarrow>=14
